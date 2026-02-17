@@ -7,7 +7,7 @@ load_dotenv()
 
 TOKEN = os.getenv('TOKEN')
 bot = telebot.TeleBot(TOKEN)
-print("Бот запущено!")
+print("Бот запущено!!")
 
 
 @bot.message_handler(commands=['start'])
